@@ -3,9 +3,9 @@ import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import toplefthand from "../assets/top-left-hand.png";
 import bottomrighthand from "../assets/bottom-right-hand.png";
-import star1 from "../assets/Star1.png";
-import star2 from "../assets/Star2.png";
-import star3 from "../assets/Star3.png";
+import star1 from "../assets/star1.png";
+import star2 from "../assets/star2.png";
+import star3 from "../assets/star3.png";
 import { useNavigate } from "react-router-dom";
 
 
