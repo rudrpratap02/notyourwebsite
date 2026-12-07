@@ -21,11 +21,11 @@ function App() {
         <Routes>
             <Route path="/" element={<HomePage/>} />
             <Route path="/red_string" element={<Scroll  />} />
-            <Route path="/wait" element={<CountdownTimer/>}/>
+            <Route path="/surprise" element={<CountdownTimer/>}/>
             <Route path="/puzzle" element={<LoginPagev1/>}/>
 
             <Route  element={<AuthPage/>}>
-            <Route path="/surprise" element={<Present/>}/>
+            <Route path="/present" element={<Present/>}/>
             </Route>  
         </Routes>
      </Router>
