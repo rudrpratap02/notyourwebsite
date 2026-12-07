@@ -1,12 +1,13 @@
 
 
 import {HashRouter as Router, Routes, Route} from 'react-router-dom'
-import { useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
-import FlipClockCountdown from '@leenguyen/react-flip-clock-countdown';
+
 import CountdownTimer from './componets/CountdownTimer';
 import Scroll from './pages/Scroll';
 import AuthPage from './componets/AuthPage';
+import HomePage from './pages/HomePage';
+import Present from './pages/Present';
+import LoginPagev1 from './pages/LoginPagev1'
 
 function App() {
 
@@ -18,10 +19,14 @@ function App() {
     <>
      <Router>
         <Routes>
-            <Route path="/" element={<LoginPage/>} />
+            <Route path="/" element={<HomePage/>} />
             <Route path="/red_string" element={<Scroll  />} />
-            <Route path="/surprise" element={<CountdownTimer/>}/>
-            <Route path="/puzzle" element={<AuthPage/>}/>
+            <Route path="/wait" element={<CountdownTimer/>}/>
+            <Route path="/puzzle" element={<LoginPagev1/>}/>
+
+            <Route  element={<AuthPage/>}>
+            <Route path="/surprise" element={<Present/>}/>
+            </Route>  
         </Routes>
      </Router>
     </>
