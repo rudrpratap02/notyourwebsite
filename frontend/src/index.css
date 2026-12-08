@@ -145,8 +145,8 @@ body{
 
 .my-flip-clock {
   
-  --fcc-digit-block-width: 150px;
-  --fcc-digit-block-height: 200px; /* Use an even number for crisp 3D splits */
+  --fcc-digit-block-width: 100px;
+  --fcc-digit-block-height: 130px; /* Use an even number for crisp 3D splits */
   --fcc-digit-font-size: 96px;
   --fcc-digit-color: #ffffff;
   --fcc-background: #1a1a1a;
