@@ -1,12 +1,13 @@
-const jwt = require('jsonwebtoken');
+import jwt from 'jsonwebtoken';
 
-module.exports = function handler(req, res) {
-  // Extract auth_token from the Cookie header
+export default function handler(req, res) {
   const cookieHeader = req.headers.cookie || '';
   const match = cookieHeader.match(/(?:^|;\s*)auth_token=([^;]+)/);
   const token = match ? match[1] : null;
 
-  if (!token) return res.status(401).json({ authenticated: false });
+  if (!token) {
+    return res.status(401).json({ authenticated: false });
+  }
 
   try {
     jwt.verify(token, process.env.JWT_SECRET);
@@ -14,4 +15,4 @@ module.exports = function handler(req, res) {
   } catch {
     return res.status(401).json({ authenticated: false });
   }
-};
+}
