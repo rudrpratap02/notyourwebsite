@@ -162,3 +162,60 @@ body{
   word-spacing: 2px;
   font-size: 1 rem;
 }
+
+
+.hint-space {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 50px 0px;
+     gap: 30px;
+     margin-top: 50px;
+     height: 100%;
+}
+
+.hints {
+     font-family: "Instrument Serif", regular;
+     padding: 20px 10px;
+     word-spacing: 5px;
+     font-size: 1.5rem;
+}
+
+.hints h1 {
+     margin-bottom: 22px;
+}
+
+.hint-space img {
+     width: 300px;
+}
+
+
+.instruction {
+     margin: -20px -50px;
+}
+
+
+
+.password {
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     display: flex;
+     gap: 50px;
+     margin-top: -300px;
+}
+
+.pass {
+     background-color: rgb(255, 255, 255);
+     padding: 10px 20px;
+     width: 50vw;
+     border-radius: 1em;
+}
+
+.pass-btn {
+     padding: 10px 20px;
+     background-color: rgb(77, 50, 33);
+     color: whitesmoke;
+     border-radius: 1em;
+}
+
