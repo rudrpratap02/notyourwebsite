@@ -218,3 +218,23 @@ body{
   flex-shrink: 0; /* Prevents the button from squishing on smaller screens */
   cursor: pointer;
 }
+
+.yt-link div{
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  word-spacing: 5px;
+  font-size: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+}
+
+.yt-link a{
+  background-color: rgb(77, 50, 33);
+  padding: 0px 10px;
+  margin: 0px 10px;
+  color:#ffffff 
+}
+
