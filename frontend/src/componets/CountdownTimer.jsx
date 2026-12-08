@@ -6,7 +6,7 @@ import { useNavigate } from 'react-router-dom';
 
 function CountdownTimer() {
   // Set your target date/time (e.g., New Year's Eve)
-  const targetDate = new Date('2026-12-08T12:15:59').getTime();
+  const targetDate = new Date('2026-12-08T12:18:59').getTime();
 
   const navigate = useNavigate();
 
