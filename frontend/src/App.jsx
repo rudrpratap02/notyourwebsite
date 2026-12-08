@@ -18,7 +18,7 @@ function App() {
 
         {/* Outer Gate: Requires valid vault_token cookie before loading ANY site page */}
       
-          <Route path="/home" element={<HomePage />} />
+          <Route path="/" element={<HomePage />} />
           <Route path="/red_string" element={<Scroll />} />
           <Route path="/surprise" element={<CountdownTimer />} />
           <Route path="/puzzle" element={<LoginPagev1 />} />
