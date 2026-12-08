@@ -156,66 +156,65 @@ body{
   --fcc-divider-color: rgba(255, 255, 255, 0.2);
 }
 
-.puzzle-button{
-  font-family: "Instrument Serif",regular;
+.puzzle-button {
+  font-family: "Instrument Serif", serif;
   font-weight: bold;
   word-spacing: 2px;
-  font-size: 1 rem;
+  font-size: 1rem; /* Removed space between 1 and rem */
 }
 
-
 .hint-space {
-     display: flex;
-     justify-content: center;
-     align-items: center;
-     padding: 50px 0px;
-     gap: 30px;
-     margin-top: 50px;
-     height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0px;
+  gap: 30px;
+  margin-top: 50px;
 }
 
 .hints {
-     font-family: "Instrument Serif", regular;
-     padding: 20px 10px;
-     word-spacing: 5px;
-     font-size: 1.5rem;
+  font-family: "Instrument Serif", serif;
+  padding: 20px 10px;
+  word-spacing: 5px;
+  font-size: 1.5rem;
 }
 
 .hints h1 {
-     margin-bottom: 22px;
+  margin-bottom: 22px;
 }
 
 .hint-space img {
-     width: 300px;
+  width: 300px;
 }
-
 
 .instruction {
-     margin: -20px -50px;
+  margin: -20px -50px;
 }
 
-
+/* --- Key Fixes Below --- */
 
 .password {
-     justify-content: center;
-     align-items: center;
-     height: 100vh;
-     display: flex;
-     gap: 50px;
-     margin-top: -300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  /* Removed height: 100vh and negative margin-top */
+  margin-top: 40px; 
+  padding-bottom: 50px;
 }
 
 .pass {
-     background-color: rgb(255, 255, 255);
-     padding: 10px 20px;
-     width: 50vw;
-     border-radius: 1em;
+  background-color: rgb(255, 255, 255);
+  padding: 10px 20px;
+  width: 50vw;
+  border-radius: 1em;
 }
 
 .pass-btn {
-     padding: 10px 20px;
-     background-color: rgb(77, 50, 33);
-     color: whitesmoke;
-     border-radius: 1em;
+  padding: 10px 20px;
+  background-color: rgb(77, 50, 33);
+  color: whitesmoke;
+  border-radius: 1em;
+  flex-shrink: 0; /* Prevents the button from squishing on smaller screens */
+  cursor: pointer;
 }
-

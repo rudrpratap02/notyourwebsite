@@ -24,9 +24,9 @@ function App() {
             <Route path="/surprise" element={<CountdownTimer/>}/>
             <Route path="/puzzle" element={<LoginPagev1/>}/>
 
-            <Route  element={<AuthPage/>}>
+            
             <Route path="/present" element={<Present/>}/>
-            </Route>  
+            
         </Routes>
      </Router>
     </>
